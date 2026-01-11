@@ -59,10 +59,12 @@ Real-time chat with player attribution, input sanitization, and auto-scroll beha
 <p align="center">
   <img src="docs/System Architecture.png" alt="System Architecture Diagram" width="800">
 </p>
+
 **Message Flow**
 <p align="center">
   <img src="docs/Message Flow.png" alt="Message Flow Diagram" width="800">
 </p>
+
 1. Client action → JSON event sent via WebSocket  
 2. Server validates and mutates authoritative game state  
 3. State delta broadcast to all players in the session  
