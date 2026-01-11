@@ -107,16 +107,19 @@ Requirements: Java 11+, Maven 3.6+, Modern browser with WebSocket support
 ---
 ## **PART 8 — Project Stats & Final Note**
 
-```md
 ## Project Statistics
 
-| Metric              | Value                         |
-|---------------------|-------------------------------|
-| Backend LOC         | ~800 (Java)                   |
-| Frontend LOC        | ~600 (JavaScript)             |
-| Concurrent Games    | Unlimited (memory-bound)      |
-| Players per Game    | 4                             |
-| Grid Size           | 15 × 15 (225 cells)           |
-| Latency             | < 50ms (local network)        |
+| Metric           | Value                    |
+|------------------|--------------------------|
+| Backend LOC      | ~800 (Java)              |
+| Frontend LOC     | ~600 (JavaScript)        |
+| Concurrent Games | Unlimited (memory-bound) |
+| Players per Game | 4                        |
+| Grid Size        | 15 × 15 (225 cells)      |
+| Latency          | < 50ms (local network)   |
+
 > **Note**  
-This project prioritizes architectural clarity and real-time correctness. Production deployment would require thread-safe word claiming, per-game connection pools to avoid O(n) broadcasts, and reconnection handling via session tokens.
+> This project prioritizes architectural clarity and real-time correctness.  
+> Production deployment would require thread-safe word claiming, per-game
+> connection pools to avoid O(n) broadcasts, and reconnection handling via
+> session tokens.
